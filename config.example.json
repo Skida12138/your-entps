@@ -1,0 +1,17 @@
+{
+  "api_key": "sk-your-key",
+  "base_url": "https://api.anthropic.com",
+  "model": "claude-opus-4-6",
+  "thinking": {
+    "type": "adaptive"
+  },
+  "tavily_api_key": "",
+  "tavily_base_url": "https://api.tavily.com",
+  "tavily_max_results": 5,
+  "soul_path": "soul.example.md",
+  "user_profile_path": "user_profile.example.md",
+  "memory_path": "data/memory.sqlite3",
+  "export_dir": "exports",
+  "recent_rounds": 2,
+  "temperature": 0.8
+}

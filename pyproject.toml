@@ -1,0 +1,17 @@
+[project]
+name = "your-entps"
+version = "0.1.0"
+description = "你的ENTP们：多角色人生重大决策辩论 agent"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "anthropic>=0.71.0",
+  "openai>=2.0.0",
+]
+
+[project.scripts]
+your-entps = "your_entps.cli:main"
+your-entps-web = "your_entps.web:main"
+
+[tool.setuptools.packages.find]
+include = ["your_entps*"]

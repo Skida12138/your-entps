@@ -1,0 +1,10 @@
+config.json
+data/memory.sqlite3
+soul.md
+user_profile.md
+__pycache__
+exports
+workspaces
+.venv
+.DS_Store
+your_entps.egg-info
